@@ -11,13 +11,13 @@ FBM Live Auction is a live-auction Marketplace app that allows users to bid on i
 * Logged in users are directed to the main marketplace page, where they have access to live auctions.
 * Logged out users are (re)directed to the main marketplace page, but with a login prompt in the top right corner.
 
-# 2. Items
+## 2. Items
 
 * Users can create Items, with a name, associated image, and recommended price.
 * Users can edit and delete their own items.
 * Other users can only see items once they are part of an auction.
 
-## 2. Auctions
+## 3. Auctions
 
 * Auctions are listed on the main page, with auctions listed by nearest date. (Past auctions will be listed at the bottom)
 * As a seller, users can create auctions, with an associated Item, item price, and end of auction datetime.
