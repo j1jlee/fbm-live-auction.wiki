@@ -2,7 +2,7 @@
 
 ### Updated Schema:
 
-![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/48baafaa-a9a6-447e-bd6f-9650f50c6862)
+![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/a0d691ba-1787-4faa-85fa-3e45622ef96d)
 
 
 ### Outdated Schema 2:
