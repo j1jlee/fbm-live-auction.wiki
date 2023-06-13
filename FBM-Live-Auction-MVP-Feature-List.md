@@ -31,4 +31,6 @@ TBA
 
 # Bonus Features
 
-TBA
+## 1. Live Auction Chat
+* Each auction will also have a live chat, with user ids randomized for anonymity.
+* Quick bid buttons, with set amounts ($1, $5, $10 etc) will be added near the chat for quick access.
