@@ -2,7 +2,8 @@
 
 ### Updated Schema:
 (Under Auctions, set "bids" as relationship between Auctions and Bids; querying for Auctions.bids will give a list of _all_ related Bids) 
-![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/9186459c-d132-42bd-8980-34f20540bb2e)
+(Also, set all monetary values (Users.cashCents, Bids.BidAmountCents, Auctions.startingBidCents, Auction.finalBidCents to int, to avoid floating point issues)
+![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/b3084678-f0dc-4351-821c-31d6f2ef66a5)
 
 
 ### Outdated Schema 3:
