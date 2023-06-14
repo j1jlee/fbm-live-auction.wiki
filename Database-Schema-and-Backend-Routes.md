@@ -1,6 +1,11 @@
 ## Database Schema
 
 ### Updated Schema:
+(Set bids to "int", foreign key)
+![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/59c0e442-d886-47d2-8257-52166f795760)
+
+
+### Outdated Schema 4:
 (Under Auctions, set "bids" as relationship between Auctions and Bids; querying for Auctions.bids will give a list of _all_ related Bids) 
 (Also, set all monetary values (Users.cashCents, Bids.BidAmountCents, Auctions.startingBidCents, Auction.finalBidCents to int, to avoid floating point issues)
 ![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/b3084678-f0dc-4351-821c-31d6f2ef66a5)
