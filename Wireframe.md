@@ -9,3 +9,7 @@ Auction page:
 
 Login:
 ![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/52733821-c14e-484b-9b26-084ee81911a6)
+
+Signup:
+
+![image](https://github.com/j1jlee/fbm-live-auction/assets/42744694/f43385e3-98e1-4877-9eb3-2224ccce47c1)
