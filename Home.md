@@ -1,7 +1,7 @@
 # Marketplace Live Auction
 Marketplace Live Auction is a soft clone of FaceBook MarketPlace, and live auction sites such as <a href="https://www.auctionzip.com/online-auctions/">AuctionZip.com<a>
 
-The idea is to bring the excitement of live sales and items to a marketplace of used goods and antiquesitemndex
+The idea is to bring the excitement of live sales and items to a marketplace of used goods and antiques.
 
 ## Technologies Used
 Javascript
