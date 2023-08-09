@@ -14,8 +14,9 @@ FBM Live Auction is a live-auction Marketplace app that allows users to bid on i
 ## 2. Items
 
 * Users can create Items, with a name, associated image, and recommended price.
+* Users can specify an image URL, or upload an image to AWS to represent said item.
 * Users can edit and delete their own items.
-* Other users can only see items once they are part of an auction.
+* On the items page, users can see items they've uploaded/won, or a preview of other users' items.
 
 ## 3. Auctions
 
@@ -25,12 +26,8 @@ FBM Live Auction is a live-auction Marketplace app that allows users to bid on i
 * Once the auction begins, users can bid on the item with higher and higher amounts until the auction concludes.
 * During the auction, the user with the highest bid will have a pseudonym and their bid amount displayed.
 
-# Future Features
+## 4. Live Chat
 
-TBA
+* Within each auction, users can chat with one another to discuss the proceeding auction.
+* Under an auction log, users can see all previous auction bids, and any chat message that is transmitted after joining said auction.
 
-# Bonus Features
-
-## 1. Live Auction Chat
-* Each auction will also have a live chat, with user ids randomized for anonymity.
-* Quick bid buttons, with set amounts ($1, $5, $10 etc) will be added near the chat for quick access.
