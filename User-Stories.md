@@ -40,7 +40,9 @@
     * If the attempted bid is larger than the current bid amount, an anonymous version of my username should show on the auction page, with my current bid displayed.
     * If the attempted bid amount exceeds the amount that the user has in their wallet, I should be shown an error message in red saying so.
     * Once the auction timer reaches zero, the auction page should display a congratulatory message to the highest bidder, and the auctioned Item should be added to the winning user's inventory. The auctioned item's "last known price" will also be updated to the "final bid" amount of the auction.
-* Users in an auction can also participate in a live chat, where they type in a message into the field below the bid log. Other users can see all previous bids made on the auction, as well as any chat message that has been sent since they joined the auction.
+
+# Live Chat
+* As part of an auction, I should be able to participate in a live chat by typing into the field below the bid log. Other users can see all previous bids made on the auction, as well as any chat message that has been sent since they joined the auction.
 
 # Items
 * Items should either be created by clicking on the "Items" tab on the navbar, then on "Create new item" on the Item list page, or created alongside a new auction.
@@ -50,5 +52,3 @@
     * (From the auction page, I should also be able to select pre-existing items from my inventory, and select them from a list of item names to add onto the auction)
 * From the "Items" page, I should be able to click on "Edit Item" and "Remove Item" buttons to open Modals which would allow me to either edit item attributes, or remove them from my inventory entirely.
 
-# Miscellaneous User Functionality
-* The navbar should also have a link to "Auctions", which should show both 1) current auctions of which I am the host/creator, and 2) auctions in which I am currently bidding/bid in the past.
