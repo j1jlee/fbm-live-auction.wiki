@@ -10,6 +10,7 @@
 ### Users ('api/users')
 - GET all users (GET '/')
 - GET user by Id (GET '/:userId')
+- Add to user wallet (PUT '/<int:id>/wallet')
 
 ### Auctions ('api/auctions')
 - GET all auctions (GET '/')
